@@ -1,0 +1,14 @@
+C:\Users\jaemi\OneDrive\바탕 화면\개발\대학\겜프\medicine\bin\Debug\net8.0\MedicineReminder.exe
+C:\Users\jaemi\OneDrive\바탕 화면\개발\대학\겜프\medicine\bin\Debug\net8.0\MedicineReminder.deps.json
+C:\Users\jaemi\OneDrive\바탕 화면\개발\대학\겜프\medicine\bin\Debug\net8.0\MedicineReminder.runtimeconfig.json
+C:\Users\jaemi\OneDrive\바탕 화면\개발\대학\겜프\medicine\bin\Debug\net8.0\MedicineReminder.dll
+C:\Users\jaemi\OneDrive\바탕 화면\개발\대학\겜프\medicine\bin\Debug\net8.0\MedicineReminder.pdb
+C:\Users\jaemi\OneDrive\바탕 화면\개발\대학\겜프\medicine\obj\Debug\net8.0\MedicineReminder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jaemi\OneDrive\바탕 화면\개발\대학\겜프\medicine\obj\Debug\net8.0\MedicineReminder.AssemblyInfoInputs.cache
+C:\Users\jaemi\OneDrive\바탕 화면\개발\대학\겜프\medicine\obj\Debug\net8.0\MedicineReminder.AssemblyInfo.cs
+C:\Users\jaemi\OneDrive\바탕 화면\개발\대학\겜프\medicine\obj\Debug\net8.0\MedicineReminder.csproj.CoreCompileInputs.cache
+C:\Users\jaemi\OneDrive\바탕 화면\개발\대학\겜프\medicine\obj\Debug\net8.0\MedicineReminder.dll
+C:\Users\jaemi\OneDrive\바탕 화면\개발\대학\겜프\medicine\obj\Debug\net8.0\refint\MedicineReminder.dll
+C:\Users\jaemi\OneDrive\바탕 화면\개발\대학\겜프\medicine\obj\Debug\net8.0\MedicineReminder.pdb
+C:\Users\jaemi\OneDrive\바탕 화면\개발\대학\겜프\medicine\obj\Debug\net8.0\MedicineReminder.genruntimeconfig.cache
+C:\Users\jaemi\OneDrive\바탕 화면\개발\대학\겜프\medicine\obj\Debug\net8.0\ref\MedicineReminder.dll
